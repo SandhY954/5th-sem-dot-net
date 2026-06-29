@@ -1,0 +1,7 @@
+C:\Users\sandhya\source\repos\unit4\bin\Debug\unit4.exe.config
+C:\Users\sandhya\source\repos\unit4\bin\Debug\unit4.exe
+C:\Users\sandhya\source\repos\unit4\bin\Debug\unit4.pdb
+C:\Users\sandhya\source\repos\unit4\obj\Debug\unit4.csproj.AssemblyReference.cache
+C:\Users\sandhya\source\repos\unit4\obj\Debug\unit4.csproj.CoreCompileInputs.cache
+C:\Users\sandhya\source\repos\unit4\obj\Debug\unit4.exe
+C:\Users\sandhya\source\repos\unit4\obj\Debug\unit4.pdb
