@@ -1,0 +1,12 @@
+C:\Users\sandhya\source\repos\Database\bin\Debug\Database.exe.config
+C:\Users\sandhya\source\repos\Database\bin\Debug\Database.exe
+C:\Users\sandhya\source\repos\Database\bin\Debug\Database.pdb
+C:\Users\sandhya\source\repos\Database\bin\Debug\MySql.Data.dll
+C:\Users\sandhya\source\repos\Database\bin\Debug\System.Memory.dll
+C:\Users\sandhya\source\repos\Database\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\sandhya\source\repos\Database\bin\Debug\MySql.Data.xml
+C:\Users\sandhya\source\repos\Database\obj\Debug\Database.csproj.AssemblyReference.cache
+C:\Users\sandhya\source\repos\Database\obj\Debug\Database.csproj.CoreCompileInputs.cache
+C:\Users\sandhya\source\repos\Database\obj\Debug\Database.csproj.Up2Date
+C:\Users\sandhya\source\repos\Database\obj\Debug\Database.exe
+C:\Users\sandhya\source\repos\Database\obj\Debug\Database.pdb
